@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>StyleTech Beauty</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&display=swap" rel="stylesheet">
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Poppins', sans-serif;
+    }
+    body {
+      background: #f4f4f9;
+      color: #333;
+    }
+    header {
+      background: linear-gradient(90deg, #000000, #434343);
+      padding: 20px;
+      text-align: center;
+      color: white;
+      font-size: 2rem;
+      font-weight: 600;
+    }
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 40px;
+      background-color: #fff;
+      padding: 10px;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    }
+    nav a {
+      text-decoration: none;
+      color: #444;
+      font-weight: 500;
+    }
+    .hero {
+      background: url('https://images.unsplash.com/photo-1542291026-7eec264c27ff') no-repeat center/cover;
+      height: 60vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-size: 2.5rem;
+      font-weight: bold;
+      text-shadow: 2px 2px 6px rgba(0,0,0,0.7);
+    }
+    .products {
+      padding: 40px 20px;
+      max-width: 1200px;
+      margin: auto;
+    }
+    .category {
+      margin-bottom: 40px;
+    }
+    .category h2 {
+      font-size: 2rem;
+      margin-bottom: 20px;
+      color: #222;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+      gap: 20px;
+    }
+    .product {
+      background: #fff;
+      border-radius: 12px;
+      padding: 20px;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.1);
+      transition: transform 0.3s;
+    }
+    .product:hover {
+      transform: translateY(-8px);
+    }
+    .product img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 8px;
+    }
+    .product h3 {
+      font-size: 1.2rem;
+      margin: 10px 0 5px;
+    }
+    .product p {
+      font-size: 0.95rem;
+      margin-bottom: 10px;
+      color: #666;
+    }
+    .price {
+      font-weight: bold;
+      color: #000;
+    }
+    footer {
+      background: #222;
+      color: #ccc;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+  <header>StyleTech Beauty</header>
+  <nav>
+    <a href="#kleidung">Kleidung</a>
+    <a href="#elektronik">Elektronik</a>
+    <a href="#beauty">Beauty</a>
+  </nav>
+  <section class="hero">
+    Willkommen bei deinem StyleTech Online-Shop
+  </section>
+
+  <!-- Produkte -->
+  <section class="products" id="kleidung">
+    <div class="category">
+      <h2>Kleidung</h2>
+      <div class="grid">
+        <div class="product">
+          <img src="https://images.unsplash.com/photo-1600180758890-6da8f2aabf02" alt="T-Shirt">
+          <h3>Stylisches T-Shirt</h3>
+          <p>Bequemes und modernes T-Shirt für den Alltag.</p>
+          <div class="price">€24,99</div>
+        </div>
+        <div class="product">
+          <img src="https://images.unsplash.com/photo-1530845641078-c7c577d1f30b" alt="Jacke">
+          <h3>Winterjacke</h3>
+          <p>Warm und stylisch durch den Winter.</p>
+          <div class="price">€89,99</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="products" id="elektronik">
+    <div class="category">
+      <h2>Elektronik</h2>
+      <div class="grid">
+        <div class="product">
+          <img src="https://images.unsplash.com/photo-1510552776732-03e61cf4b144" alt="Kopfhörer">
+          <h3>Bluetooth Kopfhörer</h3>
+          <p>Kristallklarer Sound und kabelloser Komfort.</p>
+          <div class="price">€59,99</div>
+        </div>
+        <div class="product">
+          <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9" alt="Smartphone">
+          <h3>Smartphone X</h3>
+          <p>Modernes Design mit leistungsstarker Technik.</p>
+          <div class="price">€499,00</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="products" id="beauty">
+    <div class="category">
+      <h2>Beauty</h2>
+      <div class="grid">
+        <div class="product">
+          <img src="https://images.unsplash.com/photo-1600185364722-3f9e3fef4857" alt="Lippenstift">
+          <h3>Lippenstift Rot</h3>
+          <p>Intensive Farbe für ein perfektes Lächeln.</p>
+          <div class="price">€14,99</div>
+        </div>
+        <div class="product">
+          <img src="https://images.unsplash.com/photo-1612178990508-9e78c0b0e621" alt="Parfum">
+          <h3>Duftwasser Eleganz</h3>
+          <p>Ein Hauch von Luxus für den Alltag.</p>
+          <div class="price">€39,99</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    &copy; 2025 StyleTech Beauty. Alle Rechte vorbehalten.
+  </footer>
+</body>
+</html>
